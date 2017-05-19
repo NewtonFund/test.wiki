@@ -9,4 +9,4 @@ This is a GitHub Wiki.  For the **Newton fund** test project.
     int main()
     {}
 
-![A picture of Bob Dylan](https://commons.wikimedia.org/wiki/File%3ADylan_Construction.jpg)
+![A picture of Bob Dylan](https://upload.wikimedia.org/wikipedia/commons/c/c2/Dylan_Construction.jpg)
